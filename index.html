@@ -13,13 +13,15 @@
 <div id="header">
     <div class="container">
         <nav>
-            <img src="assets/youalreadyundermygenjutsu.jpg" class="logo">
+            <div class="logo-blink-box">
+                <img src="assets/youalreadyundermygenjutsu.jpg" class="logo" alt="Logo">
+            </div>
             <ul>
                 <li><a href="index.html">Home</a></li>
-                <li><a href="#">About Me</a></li>
-                <li><a href="#">Projects</a></li>
-                <li><a href="#">Certificates</a></li>
-                <li><a href="#">Contact</a></li>
+                <li><a href="#about">About Me</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#certificates">Certificates</a></li>
+                <li><a href="#contact">Contact</a></li>
             </ul>
         </nav>
 
@@ -27,7 +29,7 @@
 
         <div class="header-text">
             <h1>{Hello},<br>I am <span>Abhay</span> </h1>
-            <p>Enthusiastic Fresher</p>
+            <p><span id="typewriter" class="typewriter">Enthusiastic Fresher</span></p>
         </div>
     </div>
 </div>
@@ -37,10 +39,21 @@
 <div id="about">
     <div class="container">
         <div class="row">
-            <div class="about-col-1"><img src="assets/about.png" alt=""></div>
+            <div class="about-col-1">
+                <div class="about-flip-card">
+                    <div class="about-flip-inner">
+                        <div class="about-flip-front">
+                            <img src="assets/about.png" alt="Abhay">
+                        </div>
+                        <div class="about-flip-back">
+                            <h3>About Me</h3>
+                            <p>I am a B.Tech Computer Science &amp; Engineering graduate with hands-on experience in <strong>QA &amp; Manual Testing</strong>, <strong>Python development</strong>, and <strong>Data Analytics</strong>. Through internships at MyDailyWork and Amdox alongside my Mentor SME role at TTEC, I have built a strong foundation in SDLC/STLC, test case design, bug tracking with Jira and Postman, and building Python applications with Flask, Django, and FastAPI. Driven by curiosity and attention to detail, I enjoy ensuring software quality, solving real-world problems, and mentoring peers.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
             <div class="about-col-2">
                 <h1 class="sub-title">About Me</h1>
-                <p>I am a B.Tech Graduate, I am a fresher with full of passion and energy, ready to work in real world and use all my knowlegdge.</p>
             
             <!-- there are my three main tab -->
             
@@ -59,10 +72,11 @@
                 <ul>
                     <li><span>Languages</span><br>Python, JavaScript, C/C++, SQL</li>
                     <li><span>Frameworks</span><br>Flask, Django, FastAPI</li>
-                    <li><span>Libraries</span><br>Requests, Pandas, Matplotlib,NumPy</li>
+                    <li><span>Libraries</span><br>Requests, Pandas, Matplotlib, NumPy</li>
                     <li><span>Web Technology</span><br>HTML, CSS</li>
-                    <li><span>Technical Knowledge</span><br>Linux, SDLC, QA, Github, Cyber Security(Beginner)</li>
-                    
+                    <li><span>QA &amp; Manual Testing</span><br>SDLC, STLC, Test Case Design, Bug Life Cycle, Functional, Regression, Smoke &amp; Sanity Testing</li>
+                    <li><span>QA Tools</span><br>Jira, Postman, Chrome DevTools, GitHub, SQL (Data Validation)</li>
+                    <li><span>Technical Knowledge</span><br>Linux, GitHub, Cyber Security (Beginner)</li>
                 </ul>
             </div>
 
@@ -203,7 +217,20 @@
 <script src="script.js"></script>
 
 
-<!------------------footer------------------->
+<!------------------contact / footer------------------->
+<div id="contact">
+    <div class="container">
+        <h1 class="sub-title">Contact Me</h1>
+        <div class="contact-links">
+            <a href="https://www.linkedin.com/in/lodhiabhay" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="https://www.github.com/vabhayv" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="https://wa.me/917000314901" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+        </div>
+    </div>
+    <div class="copyright">
+        <p>Copyright &copy; Abhay. Personal Portfolio.</p>
+    </div>
+</div>
 </body>
 </html>
 

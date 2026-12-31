@@ -21,6 +21,8 @@ var tabcontents = document.getElementsByClassName("tab-contents");
         "Enthusiastic Fresher",
         "QA & Manual Testing Enthusiast",
         "Python & Backend Developer",
+        "Youtuber {Blaze Gunner Gamer}",
+        "Mentor",
         "Data Science & Analytics Intern",
         "B.Tech CSE Graduate"
     ];
